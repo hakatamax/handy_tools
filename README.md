@@ -30,4 +30,4 @@ sh build.sh    # src/ → docs/app.js と分割チャンク
 GitHub Pages は `main` ブランチの `docs/` フォルダから公開しています。
 `test/` は puppeteer-core による動作テストです（テスト用ファイルの場所は `test/common.cjs` の `FX`）。
 
-`docs/pcb/` は基板メーカーを組み立てたものです（v1.0.0）。使っている部品のライセンスは `docs/pcb/THIRD_PARTY.txt` にあります。
+`docs/pcb/` は基板メーカーを組み立てたものです（v1.1.0）。使っている部品のライセンスは `docs/pcb/THIRD_PARTY.txt` にあります。
